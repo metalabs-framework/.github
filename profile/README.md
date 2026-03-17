@@ -8,6 +8,8 @@ A standalone, server-authoritative FiveM framework built from the ground up.
 |----------|-------------|
 | [meta_core](https://github.com/metalabs-framework/meta_core) | Server-only authoritative core — player sessions, identity, permissions, validation, and persistent state |
 | [meta_logic](https://github.com/metalabs-framework/meta_logic) | Client/server bridge — network transport, reactive cache, player tracking, vehicle utilities, and interaction layer |
+| [meta_bridge_qb](https://github.com/metalabs-framework/meta_bridge_qb) | QBCore compatibility bridge — migrate QB scripts to Meta Framework with minimal rewrites |
+| [docs](https://github.com/metalabs-framework/docs) | Documentation site — guides, API reference, and migration notes |
 
 ## Philosophy
 
