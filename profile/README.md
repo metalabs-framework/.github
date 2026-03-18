@@ -13,6 +13,12 @@ A standalone, server-authoritative FiveM framework built from the ground up.
 | [meta_lib](https://github.com/metalabs-framework/meta_lib) | Shared utility library — callbacks, notifications, progress bars, streaming, animations, raycasting, scaleform, DUI, formatting, validation, cron, cooldowns, and caching |
 | [meta_eco](https://github.com/metalabs-framework/meta_eco) | Server-only economy authority — accounts, transactions, invoices, payroll, taxes, loans, credit scoring, and business finance |
 
+### Products
+
+| Resource | Description |
+|----------|-------------|
+| [meta_banking](https://github.com/metalabs-framework/meta_banking) | Player-facing banking product — account management, transfers, deposits, withdrawals, invoices, loans, credit scoring, and ATM support |
+
 ### Compatibility
 
 | Resource | Description |
@@ -33,7 +39,8 @@ meta_core          server authority (sessions, identity, permissions, state)
   ├── meta_eco     economy authority (money, accounts, loans, credit)
   └── meta_lib     shared utilities (no hard dependencies, auto-detects meta_logic)
         └── meta_bridge_qb   QBCore compatibility layer
-        └── feature resources (banking, inventory, police, etc.)
+        └── meta_banking     banking product (UI + meta_eco bridge)
+        └── feature resources (inventory, police, etc.)
 ```
 
 ## Philosophy
